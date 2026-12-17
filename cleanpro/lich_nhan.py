@@ -63,7 +63,7 @@ class LichNhan:
         if self._lich_su is None:
             return None
 
-        self._lich_su.pop()
+        return self._lich_su.pop()
 
 
     def lam_lai(self):
